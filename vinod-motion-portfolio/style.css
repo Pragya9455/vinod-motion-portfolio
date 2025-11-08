@@ -1,0 +1,16 @@
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 40vh;
+    max-height: 450px;
+}
+.nav-link.active {
+    color: #00A9FF;
+    font-weight: 700;
+}
+.modal-content {
+    background-color: #1a2641;
+}
